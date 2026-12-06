@@ -1,0 +1,14 @@
+{
+  "method": "raunet",
+  "scene": "staircase",
+  "condition": "local",
+  "prompt": "A short stone staircase with three steps in a green garden, wide color photograph.",
+  "seed": 3,
+  "id": "staircase_local_s3_raunet",
+  "fingerprint": "1c4ac1fb995d0415941e1ba40e7cf0e9ac88b1a455e5ab039c334e27074ffb1e",
+  "latency_sec": 17.840837905183434,
+  "safety_flagged": false,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_selector": "2",
+  "image": "images/raunet/staircase/local/seed_3.png"
+}

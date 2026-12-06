@@ -1,0 +1,4 @@
+method,local_clip,long_range_clip,delta_clip_long_minus_local,local_latency_sec,long_range_latency_sec
+baseline,0.273366,0.262110,-0.011256,19.696220,19.771855
+raunet,0.299508,0.258130,-0.041378,17.987878,18.014574
+hidiffusion,0.293784,0.265502,-0.028281,11.738245,11.763019

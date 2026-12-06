@@ -1,0 +1,14 @@
+{
+  "method": "baseline",
+  "scene": "ship",
+  "condition": "long_range",
+  "prompt": "A long container ship carrying many shipping containers on the blue sea, wide side-view color photograph.",
+  "seed": 3,
+  "id": "ship_long_range_s3_baseline",
+  "fingerprint": "1c4ac1fb995d0415941e1ba40e7cf0e9ac88b1a455e5ab039c334e27074ffb1e",
+  "latency_sec": 19.58151087537408,
+  "safety_flagged": false,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_selector": "2",
+  "image": "images/baseline/ship/long_range/seed_3.png"
+}

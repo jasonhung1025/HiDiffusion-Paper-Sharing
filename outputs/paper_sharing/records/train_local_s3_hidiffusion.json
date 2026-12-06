@@ -1,0 +1,14 @@
+{
+  "method": "hidiffusion",
+  "scene": "train",
+  "condition": "local",
+  "prompt": "A single red railway carriage, side view, color photograph.",
+  "seed": 3,
+  "id": "train_local_s3_hidiffusion",
+  "fingerprint": "1c4ac1fb995d0415941e1ba40e7cf0e9ac88b1a455e5ab039c334e27074ffb1e",
+  "latency_sec": 11.619567323476076,
+  "safety_flagged": false,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_selector": "2",
+  "image": "images/hidiffusion/train/local/seed_3.png"
+}

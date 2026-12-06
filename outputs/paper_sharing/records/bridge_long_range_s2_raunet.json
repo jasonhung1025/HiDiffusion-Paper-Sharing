@@ -1,0 +1,14 @@
+{
+  "method": "raunet",
+  "scene": "bridge",
+  "condition": "long_range",
+  "prompt": "A long suspension bridge spanning a wide river, color landscape photograph.",
+  "seed": 2,
+  "id": "bridge_long_range_s2_raunet",
+  "fingerprint": "1c4ac1fb995d0415941e1ba40e7cf0e9ac88b1a455e5ab039c334e27074ffb1e",
+  "latency_sec": 18.326517591252923,
+  "safety_flagged": false,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_selector": "1",
+  "image": "images/raunet/bridge/long_range/seed_2.png"
+}

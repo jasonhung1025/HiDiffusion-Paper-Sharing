@@ -1,0 +1,14 @@
+{
+  "method": "baseline",
+  "scene": "building",
+  "condition": "long_range",
+  "prompt": "A long continuous row of connected brick houses, wide front-view color photograph.",
+  "seed": 1,
+  "id": "building_long_range_s1_baseline",
+  "fingerprint": "1c4ac1fb995d0415941e1ba40e7cf0e9ac88b1a455e5ab039c334e27074ffb1e",
+  "latency_sec": 19.631058717146516,
+  "safety_flagged": false,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_selector": "0",
+  "image": "images/baseline/building/long_range/seed_1.png"
+}

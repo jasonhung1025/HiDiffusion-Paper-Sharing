@@ -1,0 +1,28 @@
+
+# Python cache and installation metadata
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Temporary files and archives
+*.tmp
+*.zip
+*.log
+.run.lock
+
+# Local environment and credentials
+.env
+.env.*
+.venv/
+venv/
+
+# Unnecessary experiment outputs
+outputs/smoke_test/
+outputs/prompt_validation*/
+outputs/paper_sharing/logs/
+outputs/paper_sharing/visualizations/error_highlighting/
+
+# Review environment metadata before publishing
+outputs/paper_sharing/environment/
+environment_freeze.txt
+*.patch

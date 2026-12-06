@@ -1,0 +1,14 @@
+{
+  "method": "baseline",
+  "scene": "ship",
+  "condition": "local",
+  "prompt": "A small fishing boat on the blue sea, wide side-view color photograph.",
+  "seed": 3,
+  "id": "ship_local_s3_baseline",
+  "fingerprint": "1c4ac1fb995d0415941e1ba40e7cf0e9ac88b1a455e5ab039c334e27074ffb1e",
+  "latency_sec": 19.548942683264613,
+  "safety_flagged": false,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_selector": "2",
+  "image": "images/baseline/ship/local/seed_3.png"
+}

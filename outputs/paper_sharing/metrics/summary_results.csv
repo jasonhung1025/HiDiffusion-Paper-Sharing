@@ -1,0 +1,4 @@
+method,n,clip_mean,clip_std,latency_mean_sec,latency_std_sec,safety_flagged_n,speedup_vs_baseline,method_label
+baseline,30,0.267738,0.029827,19.734037,0.356023,0,1.000000,Original SD
+raunet,30,0.278819,0.034615,18.001226,0.305201,0,1.096261,RAU-Net Only
+hidiffusion,30,0.279643,0.027666,11.750632,0.159364,0,1.679402,Full HiDiffusion

@@ -1,0 +1,14 @@
+{
+  "method": "hidiffusion",
+  "scene": "ship",
+  "condition": "long_range",
+  "prompt": "A long container ship carrying many shipping containers on the blue sea, wide side-view color photograph.",
+  "seed": 1,
+  "id": "ship_long_range_s1_hidiffusion",
+  "fingerprint": "1c4ac1fb995d0415941e1ba40e7cf0e9ac88b1a455e5ab039c334e27074ffb1e",
+  "latency_sec": 11.66119826771319,
+  "safety_flagged": false,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_selector": "0",
+  "image": "images/hidiffusion/ship/long_range/seed_1.png"
+}

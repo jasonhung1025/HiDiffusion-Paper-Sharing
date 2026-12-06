@@ -1,0 +1,6 @@
+{
+  "id": "staircase_local_s2_hidiffusion",
+  "fingerprint": "1c4ac1fb995d0415941e1ba40e7cf0e9ac88b1a455e5ab039c334e27074ffb1e",
+  "clip_model": "openai/clip-vit-large-patch14",
+  "clip_score": 0.3137437105178833
+}

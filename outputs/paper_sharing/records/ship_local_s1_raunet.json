@@ -1,0 +1,14 @@
+{
+  "method": "raunet",
+  "scene": "ship",
+  "condition": "local",
+  "prompt": "A small fishing boat on the blue sea, wide side-view color photograph.",
+  "seed": 1,
+  "id": "ship_local_s1_raunet",
+  "fingerprint": "1c4ac1fb995d0415941e1ba40e7cf0e9ac88b1a455e5ab039c334e27074ffb1e",
+  "latency_sec": 17.830971209332347,
+  "safety_flagged": false,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_selector": "0",
+  "image": "images/raunet/ship/local/seed_1.png"
+}

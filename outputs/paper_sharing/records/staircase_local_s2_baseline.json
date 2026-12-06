@@ -1,0 +1,14 @@
+{
+  "method": "baseline",
+  "scene": "staircase",
+  "condition": "local",
+  "prompt": "A short stone staircase with three steps in a green garden, wide color photograph.",
+  "seed": 2,
+  "id": "staircase_local_s2_baseline",
+  "fingerprint": "1c4ac1fb995d0415941e1ba40e7cf0e9ac88b1a455e5ab039c334e27074ffb1e",
+  "latency_sec": 20.33877987600863,
+  "safety_flagged": false,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_selector": "1",
+  "image": "images/baseline/staircase/local/seed_2.png"
+}

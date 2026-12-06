@@ -1,0 +1,7 @@
+condition,method,n,clip_mean,clip_std,latency_mean_sec,latency_std_sec,safety_flagged_n,speedup_vs_baseline,method_label
+local,baseline,15,0.273366,0.031641,19.696220,0.375154,0,1.000000,Original SD
+long_range,baseline,15,0.262110,0.027817,19.771855,0.344606,0,1.000000,Original SD
+local,raunet,15,0.299508,0.028828,17.987878,0.309638,0,1.094972,RAU-Net Only
+long_range,raunet,15,0.258130,0.027087,18.014574,0.310952,0,1.097548,RAU-Net Only
+local,hidiffusion,15,0.293784,0.027291,11.738245,0.166551,0,1.677953,Full HiDiffusion
+long_range,hidiffusion,15,0.265502,0.020302,11.763019,0.156651,0,1.680849,Full HiDiffusion

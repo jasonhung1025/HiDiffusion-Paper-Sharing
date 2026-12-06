@@ -1,0 +1,14 @@
+{
+  "method": "hidiffusion",
+  "scene": "bridge",
+  "condition": "local",
+  "prompt": "A small wooden footbridge over a garden pond, color landscape photograph.",
+  "seed": 3,
+  "id": "bridge_local_s3_hidiffusion",
+  "fingerprint": "1c4ac1fb995d0415941e1ba40e7cf0e9ac88b1a455e5ab039c334e27074ffb1e",
+  "latency_sec": 11.538623368367553,
+  "safety_flagged": false,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_selector": "2",
+  "image": "images/hidiffusion/bridge/local/seed_3.png"
+}

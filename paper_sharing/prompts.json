@@ -1,0 +1,52 @@
+[
+  {
+    "scene": "bridge",
+    "condition": "local",
+    "prompt": "A small wooden footbridge over a garden pond, color landscape photograph."
+  },
+  {
+    "scene": "bridge",
+    "condition": "long_range",
+    "prompt": "A long suspension bridge spanning a wide river, color landscape photograph."
+  },
+  {
+    "scene": "train",
+    "condition": "local",
+    "prompt": "A single red railway carriage, side view, color photograph."
+  },
+  {
+    "scene": "train",
+    "condition": "long_range",
+    "prompt": "A long red train with many connected carriages, side view, color photograph."
+  },
+  {
+    "scene": "ship",
+    "condition": "local",
+    "prompt": "A small fishing boat on the blue sea, wide side-view color photograph."
+  },
+  {
+    "scene": "ship",
+    "condition": "long_range",
+    "prompt": "A long container ship carrying many shipping containers on the blue sea, wide side-view color photograph."
+  },
+  {
+    "scene": "building",
+    "condition": "local",
+    "prompt": "A small detached brick house surrounded by green grass, wide front-view color photograph."
+  },
+  {
+    "scene": "building",
+    "condition": "long_range",
+    "prompt": "A long continuous row of connected brick houses, wide front-view color photograph."
+  },
+  {
+    "scene": "staircase",
+    "condition": "local",
+    "prompt": "A short stone staircase with three steps in a green garden, wide color photograph."
+  },
+  {
+    "scene": "staircase",
+    "condition": "long_range",
+    "prompt": "A long continuous stone staircase extending up a green hillside, wide color photograph."
+  }
+]
